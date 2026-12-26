@@ -21,8 +21,8 @@ int main(int argc, char* argv[]) {
     showBanner();
     
     if (argc < 2) {
-        cout << "\033[1;33mUsage: ./icypher771 <URL>\033[0m" << endl;
-        cout << "Example: ./icypher771 https://example.com/login" << endl;
+        cout << "\033[1;33mUsage: ./goodman_url <URL>\033[0m" << endl;
+        cout << "Example: ./goodman_url https://example.com/login" << endl;
         return 1;
     }
 
