@@ -16,20 +16,21 @@
 
 ##  Compilation & Usage
 
-### 1. Clone the Repository
+### 1. Clone the repository
 ```bash
-git clone [https://github.com/GoodManRuto/icypher771.git](https://github.com/GoodManRuto/icypher771.git)
+git clone https://github.com/GoodManRuto/icypher771.git
 cd icypher771
-Compile the Source Code
-Make sure you have a C++ compiler installed (like g++):
+```
 
+### 2. Compile (needs a C++ compiler such as g++)
+```bash
 g++ goodman_url.cpp -o goodman_url
+```
 
-Run the Tool
-Pass any URL as an argument to scan it
+### 3. Scan a URL
+```bash
+./goodman_url https://example.com/login
+```
 
-./goodman_url [https://example.com/login](https://example.com/login)
-
-
-License
-Licensed under the MIT License - free to use and improve responsibly
+## License
+MIT License. Free to use and improve responsibly.
