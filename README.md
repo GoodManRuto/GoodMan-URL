@@ -18,8 +18,8 @@
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/GoodManRuto/icypher771.git
-cd icypher771
+git clone https://github.com/GoodManRuto/GoodMan-URL.git
+cd GoodMan-URL
 ```
 
 ### 2. Compile (needs a C++ compiler such as g++)
